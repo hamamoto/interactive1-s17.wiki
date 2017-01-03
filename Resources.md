@@ -18,7 +18,9 @@ However, if you reach a point in which you absolutely need help and must ask ano
 
 ### More
 [MIT Code Lectures] (http://6.148.scripts.mit.edu/2015/lectures)
+
 [Getting Git Right] (https://www.atlassian.com/git/)
+
 [Copy Paste Character] (http://www.copypastecharacter.com/)
 
 
