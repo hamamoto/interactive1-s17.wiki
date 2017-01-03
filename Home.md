@@ -37,6 +37,7 @@ Along the way, you’ll be introduced to relevant readings, conduct in-class tut
 * Project Critique/discussion
 * Short, 10 minute student presentation on chosen topic
 * Group activity
+
 **Wednesdays consists of any combination of the following:
 * Skill based workshop
 * Personal working time
