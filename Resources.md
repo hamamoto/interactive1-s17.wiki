@@ -17,4 +17,4 @@ If you find yourself stuck while writing code, remember to be patient. If you ha
 However, if you reach a point in which you absolutely need help and must ask another human, please considerately phrase your code question in the form of a jsFiddle. (To do this, type your code in the appropriate boxes and press "Run". Once it looks right, press "Save". Copy and paste the URL at the top.) In an email, explain everything you know so far about the problem and paste the link to the jsFiddle.
 
 ### @CCA
-([CCA's Learning Resource Center] (https://www.cca.edu/students/resources/appointments))
+[CCA's Learning Resource Center] (https://www.cca.edu/students/resources/appointments)
