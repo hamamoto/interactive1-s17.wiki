@@ -1,3 +1,3 @@
-* Composition
-* Interactive Poster
-* Personal Timeline
+* Digital Archaeology
+* Information and Authorship
+* Private and Public
