@@ -5,7 +5,7 @@ From beginners to those with more experience, students will learn the most curre
 Along the way, you’ll be introduced to relevant readings, conduct in-class tutorials, and be provided challenging exercises and projects to deepen your awareness of graphic design principles in tandem with web based practice and technology.
 
 ### Learning Outcomes
-* By the end of this course, students will:
+**By the end of this course, students will:**
 * Produce complete well-documented online projects of their own
 * Achieve working knowledge of HTML and CSS
 * Achieve firm understanding of the technology involved in implementing a website
