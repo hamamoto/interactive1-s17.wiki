@@ -27,15 +27,15 @@ Along the way, you’ll be introduced to relevant readings, conduct in-class tut
 
 ### Readings
 * Readings will be assigned each week. We will discuss the readings in class, in relation to specific websites, artworks, and each other’s work. 
+* Each student will be responsible for presenting a short verbal summary of one reading, and leading a class discussion around it. Sign up in [this Google Doc](#) for a reading and time to present.
 * Each student must submit 3 questions to that week’s Google doc (viewable in the Calendar section of this website) before 3pm the day of the assigned reading discussion. 
 * The questions should not be for the instructor, but should be for your fellow students. You must come to class prepared to discuss the texts.
 
 ### In-Class Activities
 **Mondays consists of any combination of the following:**
-* Reading discussion
+* Reading presentation/discussion
 * Topic lecture/discussion
-* Project Critique/discussion
-* Short, 10 minute student presentation on chosen topic
+* Project critique/discussion
 * Group activity
 
 **Wednesdays consists of any combination of the following:**
@@ -43,14 +43,10 @@ Along the way, you’ll be introduced to relevant readings, conduct in-class tut
 * Personal working time
 * One one one meeting
 
-### Weekly Presentation
-Each student will select a notable figure or moment in the history of the net for a pecha-kucha-style presentation. A “Pecha Kucha” or 20×20 presentation contains 20 slides, with each slide shown for 20 seconds, for a presentation of exactly 6 minutes, 40 seconds. Your pecha kucha must be online and linked to your class homepage.
-In this google doc, write your name next to one topic and one week. One presentation will occur each Tuesday at the start of class
-
 ### Grading
 * 50% Execution of Projects
 * 25% Execution of Exercises
-* 25% Participation and Presentation
+* 25% Participation and Reading Presentation
 
 ### Submitting your work
 Any exercise or project that you submit for grading must be uploaded to your class website before each class. Even if you are done with your work on your local computer, it will be considered late work if it is not visible on your class website.
