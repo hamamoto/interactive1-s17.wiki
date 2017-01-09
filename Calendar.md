@@ -1,9 +1,9 @@
 # Calendar
-### [Week 1 - Weds Jan 18](/calendar/week1.md)
+### [Week 1 - Weds Jan 18](/hamamoto/interactive1-s17/calendar/week1.md)
 * Class Intros and Overview
 * Deploy P1
 
-### Week 2 – Mon Jan 23 & Weds Jan 25
+### [Week 2 – Mon Jan 23 & Weds Jan 25](/hamamoto/interactive1-s17/calendar/week2.md)
 
 ### Week 3 - Mon Jan 30 & Weds Feb 1
 
